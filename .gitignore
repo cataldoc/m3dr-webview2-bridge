@@ -1,0 +1,3 @@
+# Runtime logs created next to the bridge files when testing in-place
+*.log
+__pycache__/
